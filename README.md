@@ -16,7 +16,7 @@ This repository serves as a centralized collection of clean, well-structured, an
 Hi, I'm **Tushar Mittal**! I am an aspiring software engineer passionate about problem-solving, algorithms, and core computer science fundamentals. This repository tracks my ongoing progress through LeetCode problems as I sharpen my technical skills, analyze algorithmic efficiency, and build a strong foundation for software engineering roles.
 
 - 🌐 **GitHub:** [@Tushar-Mittal-09](https://github.com/Tushar-Mittal-09)
-- 💡 **LeetCode:** [@Tushar-Mittal-09](https://leetcode.com/u/Tushar-Mittal-09/)
+- 💡 **LeetCode:** [@Tushar-Mittal-09](https://leetcode.com/u/kUsDUkHpL5/)
 
 ---
 
